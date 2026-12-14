@@ -1,5 +1,5 @@
 {
-  "name": "pi-minimal-mcp",
+  "name": "pi-mcp",
   "version": "0.1.0",
   "description": "Zero-dependency minimal stdio MCP server for Pi",
   "license": "MIT",

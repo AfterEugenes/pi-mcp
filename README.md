@@ -1,4 +1,4 @@
-# pi-minimal-mcp
+# pi-mcp
 
 Zero-dependency minimal stdio MCP server for [Pi](https://github.com/earendil-works/pi).
 
@@ -14,10 +14,9 @@ Exposes:
   "mcpServers": {
     "minimal": {
       "command": "node",
-      "args": ["~/.pi/agent/extensions/pi-minimal-mcp/server.mjs"],
+      "args": ["~/.pi/agent/extensions/pi-mcp/server.mjs"],
       "description": "Minimal local time and scratchpad MCP server"
     }
   }
 }
 ```
-# pi-mcp
