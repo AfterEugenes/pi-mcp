@@ -1,0 +1,10 @@
+{
+  "name": "pi-minimal-mcp",
+  "version": "0.1.0",
+  "description": "Zero-dependency minimal stdio MCP server for Pi",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "pi-minimal-mcp": "./server.mjs"
+  }
+}
